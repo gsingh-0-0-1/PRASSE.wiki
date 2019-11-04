@@ -3,28 +3,28 @@ Welcome to the Pulsar Plot Analysis Wiki
 The purpose of this program - and eventually, set of programs - is to take FFT plots and sort through them automatically
 without relying on humans. To run the main script within the working directory, do:
 
-python phasesub_stacking_alg.py [crop option] spike_thresh spike_rel_mean_dist noise_thresh noise_rel_mean_distance override nogui
+```python phasesub_stacking_alg.py [crop option] spike_thresh spike_rel_mean_dist noise_thresh noise_rel_mean_distance override nogui```
 
 I will provide details as to what each option is below, but if you’re simply looking to run this code, this is currently the best
 working option:
 
-python phasesub_stacking_alg.py reg 2.8 35 2.5 42 50000 nogui
+```python phasesub_stacking_alg.py reg 2.8 35 2.5 42 50000 nogui```
 
-spike_thresh:
+```spike_thresh```:
 This option controls the threshold for finding peaks in the data. A higher number means that less points will be flagged as 
 a spike or a pulse.
 
-spike_rel_median_dist
+```spike_rel_median_dist```:
 This controls how spike_thresh is applied. A larger number tends to stabilize this set of values to a straight line.
 
-noise_thresh:
+```noise_thresh```:
 This is the threshold for something to be considered a horizontal line, and flagged as a noise point. A higher number means that
 less points will be flagged as noise.
 
-noise_rel_mean_distance
+```noise_rel_mean_distance```:
 This serves the same purpose for noise_thresh as the spike_rel_mean_dist serves for spike_thresh
 
-override
+```override```
 This number is sort of a “veto” - if there are any points detected above this threshold, the plot will instantly be dumped into the
 pulsar folder. It’s not reliant on any values obtained from the image, which makes it a useful tool.
 
@@ -41,7 +41,7 @@ tight.
 
 To get large amounts of data to test this on, either contact me, use the included getplots.py script. Run it like this:
 
-python getplots.py [start dataset] [number of datasets] [directory to download to]
+```python getplots.py [start dataset] [number of datasets] [directory to download to]```
 
 Here’s the Google Drive link where you’ll find test data sets:
 
