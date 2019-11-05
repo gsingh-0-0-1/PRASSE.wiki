@@ -18,10 +18,10 @@ This is the threshold for something to be considered a horizontal line, and flag
 ```noise_rel_mean_distance```
 This serves the same purpose for noise_thresh as the spike_rel_mean_dist serves for spike_thresh
 
-override: 
+```override```: 
 This number is sort of a “veto” - if there are any points detected above this threshold, the plot will instantly be dumped into the pulsar folder. It’s not reliant on any values obtained from the image, which makes it a useful tool.
 
-obj_min: 
+```obj_min```: 
 This works as the opposite of the override parameter.
 
 The options demo and reg (and auto, but that’s still iffy) control where the program crops out the phase-subband graph from the FFT plot. For most data, use reg - it works for data from the GBT, at least the data provided on the PSC database. I’ll also be adding an option to manually input the location of the phase-subband graph for any given set of plots, to avoid errors - look out for that.
